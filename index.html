@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Apanur Talukder | Official Links</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+
+background:linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e3a8a,
+#2563eb
+);
+
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.container{
+width:100%;
+max-width:430px;
+}
+
+.card{
+
+background:rgba(255,255,255,.10);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.18);
+
+border-radius:28px;
+
+padding:35px 25px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.45);
+
+text-align:center;
+
+animation:fade .8s ease;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(35px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+.profile{
+width:140px;
+height:140px;
+margin:0 auto;
+border-radius:50%;
+border:4px solid rgba(255,255,255,.9);
+background:#d1d5db;
+background-size:cover;
+background-position:center;
+box-shadow:0 10px 30px rgba(37,99,235,.5);
+}
+
+.profile:hover{
+transform:scale(1.05);
+transition:.3s;
+}
+
+h1{
+margin-top:20px;
+font-size:32px;
+font-weight:700;
+color:#fff;
+}
+
+.bio{
+margin-top:10px;
+margin-bottom:30px;
+color:#e5e7eb;
+font-size:15px;
+line-height:1.8;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:16px;
+margin:14px 0;
+border-radius:16px;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+color:#fff;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.btn:hover{
+transform:translateY(-4px);
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+}
+
+.youtube{
+background:#FF0000;
+}
+
+.instagram{
+background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af,#515bd4);
+}
+
+.facebook{
+background:#1877F2;
+}
+
+.tiktok{
+background:#111;
+}
+.footer{
+margin-top:25px;
+color:#ffffffcc;
+font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="profile"></div>
+
+<h1>Apanur Talukder</h1>
+
+<p class="bio">
+Official Creator<br>
+YouTube • Instagram • Facebook • TikTok
+</p>
+
+<a class="btn youtube"
+href="https://youtube.com/@mrshortflix?si=XQMa_AtpU5BdY6U2"
+target="_blank">
+MR ShortFlix
+</a>
+
+<a class="btn youtube"
+href="https://youtube.com/@mrapanurtalukder?si=1CURkVN5mMkb_n6i"
+target="_blank">
+Mr Apanur Talukder
+</a>
+<a class="btn instagram"
+href="https://www.instagram.com/apanur_talukder_?igsh=dG43ZXlrMmk0ZTVo"
+target="_blank">
+Instagram
+</a>
+
+<a class="btn facebook"
+href="https://www.facebook.com/share/18pe2KHMF1/"
+target="_blank">
+Facebook
+</a>
+
+<a class="btn tiktok"
+href="https://www.tiktok.com/@mrapanurtalukder?_r=1&_t=ZS-97gtcbieSJc"
+target="_blank">
+TikTok
+</a>
+
+<div class="footer">
+© 2026 Apanur Talukder <br>
+All Rights Reserved
+</div>
+<style>
+.card{
+position:relative;
+overflow:hidden;
+}
+
+.card::before{
+content:"";
+position:absolute;
+top:-50%;
+left:-50%;
+width:200%;
+height:200%;
+background:radial-gradient(circle,rgba(255,255,255,.12),transparent 60%);
+animation:shine 8s linear infinite;
+pointer-events:none;
+}
+
+@keyframes shine{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.btn{
+position:relative;
+overflow:hidden;
+}
+
+.btn::after{
+content:"";
+position:absolute;
+top:0;
+left:-120%;
+width:60%;
+height:100%;
+background:rgba(255,255,255,.25);
+transform:skewX(-25deg);
+transition:.6s;
+}
+
+.btn:hover::after{
+left:150%;
+}
+
+.profile{
+transition:.4s;
+}
+
+.profile:hover{
+transform:scale(1.08) rotate(2deg);
+box-shadow:0 0 35px rgba(255,255,255,.5);
+}
+</style>
+</div>
+
+</div>
+
+</body>
+</html>
